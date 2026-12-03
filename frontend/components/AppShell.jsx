@@ -13,7 +13,7 @@ const AppShell = ({ children }) => {
 
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const [collapsed, setCollapsed] = useState(() => {
+//  const [collapsed, setCollapsed] = useState(() => {
     try {
       return localStorage.getItem("sidebar_collapsed") === "false";
     } catch {
@@ -22,18 +22,18 @@ const AppShell = ({ children }) => {
   });
 
   const [scrolled, setScrolled] = useState(false);
-  const [isMobile, setIsMobile] = useState(false);
+ // const [isMobile, setIsMobile] = useState(false);
 
   // Check screen size for responsive behavior
   useEffect(() => {
-    const checkScreenSize = () => {
+  /*  const checkScreenSize = () => {
       setIsMobile(window.innerWidth < 1024);
       if (window.innerWidth < 1024) setCollapsed(false);
     };
     checkScreenSize();
     window.addEventListener("resize", checkScreenSize);
     return () => window.removeEventListener("resize", checkScreenSize);
-  }, []);
+  }, []);*/
 
   useEffect(() => {
     try {
@@ -42,12 +42,12 @@ const AppShell = ({ children }) => {
   }, [collapsed]);
 
   // Lock body scroll when mobile drawer is open
-  useEffect(() => {
+ /* useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
     };
-  }, [mobileOpen]);
+  }, [mobileOpen]);*/
 
   // Header scroll effect
   useEffect(() => {
