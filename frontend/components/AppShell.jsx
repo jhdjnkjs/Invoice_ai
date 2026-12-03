@@ -15,9 +15,9 @@ const AppShell = ({ children }) => {
 
   const [collapsed, setCollapsed] = useState(() => {
     try {
-      return localStorage.getItem("sidebar_collapsed") === "true";
+      return localStorage.getItem("sidebar_collapsed") === "false";
     } catch {
-      return true;
+      return false;
     }
   });
 
