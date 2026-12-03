@@ -35,14 +35,14 @@ const AppShell = ({ children }) => {
     return () => window.removeEventListener("resize", checkScreenSize);
   }, []);*/
 
-  useEffect(() => {
+/*  useEffect(() => {
     try {
       localStorage.setItem("sidebar_collapsed", collapsed ? "true" : "false");
     } catch { }
   }, [collapsed]);
 
   // Lock body scroll when mobile drawer is open
- /* useEffect(() => {
+  useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
