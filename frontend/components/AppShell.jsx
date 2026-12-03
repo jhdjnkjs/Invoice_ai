@@ -1,4 +1,4 @@
-"use client";
+i"use client";
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -17,7 +17,7 @@ const AppShell = ({ children }) => {
     try {
       return localStorage.getItem("sidebar_collapsed") === "true";
     } catch {
-      return false;
+      return true;
     }
   });
 
