@@ -17,8 +17,7 @@ module.exports = {
     "./lib/**/*.{js,jsx}", // small helpers; included for completeness
   ],
   plugins: [
-    require('materialui-cards')({
-    })
+   
   ],
   theme: {
     extend: {
