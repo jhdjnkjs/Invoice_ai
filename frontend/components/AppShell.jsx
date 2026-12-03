@@ -25,7 +25,7 @@ const AppShell = ({ children }) => {
  // const [isMobile, setIsMobile] = useState(false);
 
   // Check screen size for responsive behavior
-  useEffect(() => {
+  //useEffect(() => {
   /*  const checkScreenSize = () => {
       setIsMobile(window.innerWidth < 1024);
       if (window.innerWidth < 1024) setCollapsed(false);
