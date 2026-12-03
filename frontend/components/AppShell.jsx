@@ -13,14 +13,14 @@ const AppShell = ({ children }) => {
 
   const [mobileOpen, setMobileOpen] = useState(false);
 
-//  const [collapsed, setCollapsed] = useState(() => {
+/*  const [collapsed, setCollapsed] = useState(() => {
     try {
       return localStorage.getItem("sidebar_collapsed") === "false";
     } catch {
       return false;
     }
   });
-
+*/
   const [scrolled, setScrolled] = useState(false);
  // const [isMobile, setIsMobile] = useState(false);
 
@@ -164,10 +164,10 @@ const AppShell = ({ children }) => {
         >
           {icon}
         </div>
-        {!collapsed && (
+        {collapsed && (
           <span className={appShellStyles.sidebarText}>{children}</span>
         )}
-        {!collapsed && isActive && (
+        {collapsed && isActive && (
           <div className={appShellStyles.sidebarActiveIndicator} />
         )}
       </Link>
