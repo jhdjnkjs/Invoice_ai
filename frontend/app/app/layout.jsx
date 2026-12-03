@@ -11,9 +11,9 @@ export default function AppLayout({ children }) {
   const pathname = usePathname();
 
   useEffect(() => {
-    if (isLoaded && !isSignedIn) {
+  /*  if (isLoaded && !isSignedIn) {
       router.replace(`/login?from=${encodeURIComponent(pathname)}`);
-    }
+    }*/
   }, [isLoaded, isSignedIn, pathname, router]);
 
   if (!isLoaded) {
@@ -24,9 +24,9 @@ export default function AppLayout({ children }) {
     );
   }
 
-  if (!isSignedIn) {
+  /*if (!isSignedIn) {
     return null;
-  }
+  }*/
 
   return <AppShell>{children}</AppShell>;
 }
